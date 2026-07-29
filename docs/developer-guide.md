@@ -17,6 +17,8 @@ Local history and triage data are kept under `CODEX_SECURITY_STATE_DIR/workbench
 - False positives dismissed by reviewers.
 - Matched historical occurrences.
 
+For complete SQL schema layouts, tables, write-ownership flows, and relational fields, see the [Database & Skills Reference](database-and-skills.md).
+
 ### Isolation and Environment Management
 During runtime preparation, an isolated `CODEX_HOME` directory is prepared. It copies and configures custom authentication contexts (`auth.json`) and specific sandboxing profiles, ensuring that host system environments (like custom bash configuration files) do not pollute execution states or lead to arbitrary command execution on the host machine.
 
@@ -68,6 +70,8 @@ LLMs serve as the semantic reasoning core of Codex Security:
 - **Security Scans**: Orchestrated by specialized agent skills (e.g. `deep-security-scan` or `security-scan` defined via `.md` system files) to trace complex cross-file attack paths and vulnerability contexts.
 - **Triage and Matching**: The `matchScanFindings` routine asks the model to compare semantic summaries of vulnerabilities across scans, grouping issues that share underlying root causes regardless of line shifts or wording edits.
 - **Auto-Patching**: Proposes actual source patches and validates candidate findings dynamically using specialized helper skills.
+
+For an extensive guide on the 13 specialized agent skills, standard vs. deep workflows, and multi-agent orchestration/coordination, see the [Database & Skills Reference](database-and-skills.md).
 
 ### Non-LLM Machine Learning & Static AST Helpers
 To avoid wasting model capacity and token bandwidth on mapping out repositories, Codex Security delegates initial structural tasks to local Python helpers:

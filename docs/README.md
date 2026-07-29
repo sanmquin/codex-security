@@ -15,6 +15,9 @@ This documentation folder provides deep dives into how Codex Security is structu
 - [**Security and Trust**](security-and-trust.md)
   A transparent review of how Codex Security maintains a highly secure, isolated, and sandboxed environment for code execution and scans. This document details credential management, filesystem isolation (`CODEX_HOME`), sandbox policies, and seccomp profiles.
 
+- [**Database, Skills, and Security Domain Reference**](database-and-skills.md)
+  An extensive, deep-dive reference guide covering Codex Security's persistent SQLite Workbench state database and its relation to the 13 agent skills, standard vs deep workflow states, multi-agent orchestration, and security domain coverage (AST, Threat Modeling, Validation, Attack Paths, Auto-Patching).
+
 ## Further Information
 
 - Refer to the root [README.md](../README.md) for quick-start installation, basic CLI commands, and SDK usage examples.
