@@ -18,6 +18,9 @@ This documentation folder provides deep dives into how Codex Security is structu
 - [**Database, Skills, and Security Domain Reference**](database-and-skills.md)
   An extensive, deep-dive reference guide covering Codex Security's persistent SQLite Workbench state database and its relation to the 13 agent skills, standard vs deep workflow states, multi-agent orchestration, and security domain coverage (AST, Threat Modeling, Validation, Attack Paths, Auto-Patching).
 
+- [**Basic Workflow Guide**](basic-workflow.md)
+  A detailed, step-by-step breakdown of Codex Security's primary scan workflow, identifying participating agents, skills, and exact points of SQLite database involvement, as well as alternative workflows and edge cases.
+
 ## Further Information
 
 - Refer to the root [README.md](../README.md) for quick-start installation, basic CLI commands, and SDK usage examples.
